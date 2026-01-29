@@ -1,0 +1,18 @@
+table, th, td{
+    border: 2px solid white;
+
+
+}
+
+body{
+ margin: 0;
+  padding: 0;
+  font-family:Garbriola;
+  /* replace `school.jpg` with the actual file name of your image */
+  background-image: url(https://rustandwax.com/cdn/shop/files/SzaCtrl.jpg?v=1683732604&width=500);
+  background-size: cover;
+  background-position: center;
+}
+
+
+

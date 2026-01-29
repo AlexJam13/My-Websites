@@ -1,0 +1,15 @@
+table, th, td{
+    border: 2px solid white;
+
+
+}
+
+body{
+ margin: 0;
+  padding: 0;
+  font-family:Arial, Helvetica, sans-serif;
+  /* replace `school.jpg` with the actual file name of your image */
+  background-image: url(https://i.ebayimg.com/images/g/qrUAAOSw8KFksbyP/s-l1200.jpg);
+  background-size: cover;
+  background-position: center;
+}
